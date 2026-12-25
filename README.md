@@ -11,11 +11,11 @@ I build web APIs with C# and ASP.NET Core, and I fix bugs in the open-source too
 
 ## Open source
 
-| Project | What I fixed | Status |
+| Project | What I changed | Status |
 | :-- | :-- | :-- |
 | **[curl](https://github.com/curl/curl)**<br><img alt="curl stars" src="https://img.shields.io/github/stars/curl/curl?style=flat&label=stars&color=1F6FCB"> | Copying a curl handle could store the same host twice in its HSTS cache, the list of sites that must use HTTPS. Matching entries are now merged, keeping the stricter rule. | [Merged](https://github.com/curl/curl/pull/24186), released in 8.24.0 |
 | **[Quartz.NET](https://github.com/quartznet/quartznet)**<br><img alt="Quartz.NET stars" src="https://img.shields.io/github/stars/quartznet/quartznet?style=flat&label=stars&color=1F6FCB"> | A database timeout during schema validation was reported as a schema problem. The error now names the timeout, so nobody runs a migration they don't need. | [Merged](https://github.com/quartznet/quartznet/pull/4610), released in 4.10.1 and 3.22.15 |
-| **[pgexporter](https://github.com/pgexporter/pgexporter)**<br><img alt="pgexporter stars" src="https://img.shields.io/github/stars/pgexporter/pgexporter?style=flat&label=stars&color=1F6FCB"> | PostgreSQL metrics now follow the standard Prometheus text format, with tests for the HTTP and bridge endpoints. | [Merged](https://github.com/pgexporter/pgexporter/pull/598) |
+| **[pgexporter](https://github.com/pgexporter/pgexporter)**<br><img alt="pgexporter stars" src="https://img.shields.io/github/stars/pgexporter/pgexporter?style=flat&label=stars&color=1F6FCB"> | Added tests on the HTTP and bridge endpoints that catch metric lines breaking the standard Prometheus format, and a log message for unknown lines. | [Merged](https://github.com/pgexporter/pgexporter/pull/598) |
 
 <details>
 <summary><b>See the curl fix</b></summary>
