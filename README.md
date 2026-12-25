@@ -1,4 +1,4 @@
-<img src="./profile-cover.svg" width="100%" alt="Mohamed Adel, .NET backend developer from Mansoura, Egypt. A git graph shows my branch merging into pgexporter on 5 October, curl on 29 November and Quartz.NET on 21 December 2026.">
+<img src="./cover-graphite.svg" width="100%" alt="Mohamed Adel, .NET backend developer from Mansoura, Egypt. A git graph shows my branch merging into pgexporter on 5 October, curl on 29 November and Quartz.NET on 21 December 2026.">
 
 I build web APIs with C# and ASP.NET Core, and I fix bugs in the open-source tools developers already use. I'm in my final year of Computer Science at Mansoura University and graduate in 2027.
 
