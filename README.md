@@ -62,7 +62,6 @@ SQL Server reports a command timeout as error -2, sometimes buried inside other 
 ## Projects
 
 <p>
-<a href="https://github.com/mohamed-diaa-24/PetroVision"><img src="./card-petrovision.svg" width="410" alt="PetroVision 360: watches refinery cameras for safety violations. My team&#x27;s graduation project. ASP.NET Core, SignalR, SQL Server, React."></a>
 <a href="https://github.com/Mohamedadel-prog/FinTrack"><img src="./card-fintrack.svg" width="410" alt="FinTrack: personal finance app for accounts, categories, transactions and transfers. ASP.NET Core MVC, Identity, EF Core."></a>
 <a href="https://github.com/Mohamedadel-prog/egyptian-arabic-sentiment-cpu-benchmark"><img src="./card-sentiment.svg" width="410" alt="Egyptian Arabic sentiment: my paper on sentiment models that run on an ordinary CPU. Macro-F1 on the ASTD test set: logistic regression on characters 0.451, SVM on characters 0.443, logistic regression on words 0.423, fastText 0.414, CNN 0.383."></a>
 <a href="https://github.com/Mohamedadel-prog/DevDictionary"><img src="./card-devdictionary.svg" width="410" alt="DevDictionary: an API for my own dictionary of coding terms, with examples, tags and favorites. ASP.NET Core, EF Core, JWT."></a>
